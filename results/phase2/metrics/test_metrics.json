@@ -1,0 +1,1097 @@
+{
+  "cosine_baseline": {
+    "forced": {
+      "n": 7264,
+      "threshold": 0.3472078211166776,
+      "accuracy": 0.6522577092511013,
+      "precision": 0.6240466576940332,
+      "recall": 0.7659691629955947,
+      "f1": 0.6877626699629172,
+      "specificity": 0.538546255506608,
+      "roc_auc": 0.7196802255768596,
+      "average_precision": 0.7142629743326085,
+      "confusion_matrix": {
+        "tn": 1956,
+        "fp": 1676,
+        "fn": 850,
+        "tp": 2782
+      }
+    },
+    "selective": {
+      "risk_5pct": {
+        "total": 7264,
+        "accept_count": 34,
+        "flag_count": 62,
+        "abstain_count": 7168,
+        "false_accept_count": 3,
+        "false_flag_count": 6,
+        "true_accept_count": 31,
+        "true_flag_count": 56,
+        "coverage": 0.013215859030837005,
+        "selective_risk": 0.09375,
+        "abstention_rate": 0.986784140969163,
+        "human_review_workload": 0.9953193832599119,
+        "accepted_error_rate": 0.08823529411764706,
+        "flag_precision": 0.9032258064516129,
+        "zero_coverage": false,
+        "thresholds": {
+          "lower": 0.302801161074635,
+          "upper": 0.4155235177062919
+        },
+        "target_risk": 0.05,
+        "target_feasible_on_validation": true
+      },
+      "risk_10pct": {
+        "total": 7264,
+        "accept_count": 186,
+        "flag_count": 183,
+        "abstain_count": 6895,
+        "false_accept_count": 15,
+        "false_flag_count": 13,
+        "true_accept_count": 171,
+        "true_flag_count": 170,
+        "coverage": 0.050798458149779735,
+        "selective_risk": 0.07588075880758807,
+        "abstention_rate": 0.9492015418502202,
+        "human_review_workload": 0.9743942731277533,
+        "accepted_error_rate": 0.08064516129032258,
+        "flag_precision": 0.9289617486338798,
+        "zero_coverage": false,
+        "thresholds": {
+          "lower": 0.31643569293721513,
+          "upper": 0.40305718236709287
+        },
+        "target_risk": 0.1,
+        "target_feasible_on_validation": true
+      }
+    },
+    "grid": {
+      "risk_1pct": {
+        "total": 7264,
+        "accept_count": 32,
+        "flag_count": 7,
+        "abstain_count": 7225,
+        "false_accept_count": 2,
+        "false_flag_count": 0,
+        "true_accept_count": 30,
+        "true_flag_count": 7,
+        "coverage": 0.005368942731277533,
+        "selective_risk": 0.05128205128205128,
+        "abstention_rate": 0.9946310572687225,
+        "human_review_workload": 0.9955947136563876,
+        "accepted_error_rate": 0.0625,
+        "flag_precision": 1.0,
+        "zero_coverage": false,
+        "thresholds": {
+          "lower": 0.3018745724788522,
+          "upper": 0.44540896615723885
+        },
+        "target_risk": 0.01,
+        "target_feasible_on_validation": true
+      },
+      "risk_2pct": {
+        "total": 7264,
+        "accept_count": 32,
+        "flag_count": 7,
+        "abstain_count": 7225,
+        "false_accept_count": 2,
+        "false_flag_count": 0,
+        "true_accept_count": 30,
+        "true_flag_count": 7,
+        "coverage": 0.005368942731277533,
+        "selective_risk": 0.05128205128205128,
+        "abstention_rate": 0.9946310572687225,
+        "human_review_workload": 0.9955947136563876,
+        "accepted_error_rate": 0.0625,
+        "flag_precision": 1.0,
+        "zero_coverage": false,
+        "thresholds": {
+          "lower": 0.3018745724788522,
+          "upper": 0.44540896615723885
+        },
+        "target_risk": 0.02,
+        "target_feasible_on_validation": true
+      },
+      "risk_3pct": {
+        "total": 7264,
+        "accept_count": 32,
+        "flag_count": 19,
+        "abstain_count": 7213,
+        "false_accept_count": 2,
+        "false_flag_count": 0,
+        "true_accept_count": 30,
+        "true_flag_count": 19,
+        "coverage": 0.0070209251101321585,
+        "selective_risk": 0.0392156862745098,
+        "abstention_rate": 0.9929790748898678,
+        "human_review_workload": 0.9955947136563876,
+        "accepted_error_rate": 0.0625,
+        "flag_precision": 1.0,
+        "zero_coverage": false,
+        "thresholds": {
+          "lower": 0.3018745724788522,
+          "upper": 0.4296404239607448
+        },
+        "target_risk": 0.03,
+        "target_feasible_on_validation": true
+      },
+      "risk_5pct": {
+        "total": 7264,
+        "accept_count": 34,
+        "flag_count": 62,
+        "abstain_count": 7168,
+        "false_accept_count": 3,
+        "false_flag_count": 6,
+        "true_accept_count": 31,
+        "true_flag_count": 56,
+        "coverage": 0.013215859030837005,
+        "selective_risk": 0.09375,
+        "abstention_rate": 0.986784140969163,
+        "human_review_workload": 0.9953193832599119,
+        "accepted_error_rate": 0.08823529411764706,
+        "flag_precision": 0.9032258064516129,
+        "zero_coverage": false,
+        "thresholds": {
+          "lower": 0.302801161074635,
+          "upper": 0.4155235177062919
+        },
+        "target_risk": 0.05,
+        "target_feasible_on_validation": true
+      },
+      "risk_7.5pct": {
+        "total": 7264,
+        "accept_count": 34,
+        "flag_count": 138,
+        "abstain_count": 7092,
+        "false_accept_count": 3,
+        "false_flag_count": 10,
+        "true_accept_count": 31,
+        "true_flag_count": 128,
+        "coverage": 0.0236784140969163,
+        "selective_risk": 0.0755813953488372,
+        "abstention_rate": 0.9763215859030837,
+        "human_review_workload": 0.9953193832599119,
+        "accepted_error_rate": 0.08823529411764706,
+        "flag_precision": 0.927536231884058,
+        "zero_coverage": false,
+        "thresholds": {
+          "lower": 0.302801161074635,
+          "upper": 0.4064530862918352
+        },
+        "target_risk": 0.075,
+        "target_feasible_on_validation": true
+      },
+      "risk_10pct": {
+        "total": 7264,
+        "accept_count": 186,
+        "flag_count": 183,
+        "abstain_count": 6895,
+        "false_accept_count": 15,
+        "false_flag_count": 13,
+        "true_accept_count": 171,
+        "true_flag_count": 170,
+        "coverage": 0.050798458149779735,
+        "selective_risk": 0.07588075880758807,
+        "abstention_rate": 0.9492015418502202,
+        "human_review_workload": 0.9743942731277533,
+        "accepted_error_rate": 0.08064516129032258,
+        "flag_precision": 0.9289617486338798,
+        "zero_coverage": false,
+        "thresholds": {
+          "lower": 0.31643569293721513,
+          "upper": 0.40305718236709287
+        },
+        "target_risk": 0.1,
+        "target_feasible_on_validation": true
+      },
+      "risk_15pct": {
+        "total": 7264,
+        "accept_count": 654,
+        "flag_count": 599,
+        "abstain_count": 6011,
+        "false_accept_count": 91,
+        "false_flag_count": 84,
+        "true_accept_count": 563,
+        "true_flag_count": 515,
+        "coverage": 0.17249449339207049,
+        "selective_risk": 0.13966480446927373,
+        "abstention_rate": 0.8275055066079295,
+        "human_review_workload": 0.9099669603524229,
+        "accepted_error_rate": 0.13914373088685014,
+        "flag_precision": 0.8597662771285476,
+        "zero_coverage": false,
+        "thresholds": {
+          "lower": 0.3284665238459756,
+          "upper": 0.3869447640726965
+        },
+        "target_risk": 0.15,
+        "target_feasible_on_validation": true
+      },
+      "risk_20pct": {
+        "total": 7264,
+        "accept_count": 1329,
+        "flag_count": 1129,
+        "abstain_count": 4806,
+        "false_accept_count": 266,
+        "false_flag_count": 216,
+        "true_accept_count": 1063,
+        "true_flag_count": 913,
+        "coverage": 0.3383810572687225,
+        "selective_risk": 0.19609438567941415,
+        "abstention_rate": 0.6616189427312775,
+        "human_review_workload": 0.8170429515418502,
+        "accepted_error_rate": 0.200150489089541,
+        "flag_precision": 0.8086802480070859,
+        "zero_coverage": false,
+        "thresholds": {
+          "lower": 0.3361688324058707,
+          "upper": 0.37650156374880606
+        },
+        "target_risk": 0.2,
+        "target_feasible_on_validation": true
+      }
+    },
+    "aurc": 0.24999969434726624,
+    "risk_at_full_coverage": 0.3477422907488987,
+    "subgroups": {
+      "0": {
+        "forced": {
+          "n": 1816,
+          "threshold": 0.3472078211166776,
+          "accuracy": 0.5170704845814978,
+          "precision": 0.5139765554553652,
+          "recall": 0.6277533039647577,
+          "f1": 0.5651958353991077,
+          "specificity": 0.4063876651982379,
+          "roc_auc": 0.4762973277183722,
+          "average_precision": 0.44916043418968,
+          "confusion_matrix": {
+            "tn": 369,
+            "fp": 539,
+            "fn": 338,
+            "tp": 570
+          }
+        },
+        "selective": {
+          "risk_5pct": {
+            "total": 1816,
+            "accept_count": 1,
+            "flag_count": 0,
+            "abstain_count": 1815,
+            "false_accept_count": 1,
+            "false_flag_count": 0,
+            "true_accept_count": 0,
+            "true_flag_count": 0,
+            "coverage": 0.0005506607929515419,
+            "selective_risk": 1.0,
+            "abstention_rate": 0.9994493392070485,
+            "human_review_workload": 0.9994493392070485,
+            "accepted_error_rate": 1.0,
+            "flag_precision": null,
+            "zero_coverage": false,
+            "thresholds": {
+              "lower": 0.302801161074635,
+              "upper": 0.4155235177062919
+            },
+            "target_risk": 0.05,
+            "target_feasible_on_validation": true
+          },
+          "risk_10pct": {
+            "total": 1816,
+            "accept_count": 7,
+            "flag_count": 2,
+            "abstain_count": 1807,
+            "false_accept_count": 2,
+            "false_flag_count": 2,
+            "true_accept_count": 5,
+            "true_flag_count": 0,
+            "coverage": 0.004955947136563877,
+            "selective_risk": 0.4444444444444444,
+            "abstention_rate": 0.9950440528634361,
+            "human_review_workload": 0.9961453744493393,
+            "accepted_error_rate": 0.2857142857142857,
+            "flag_precision": 0.0,
+            "zero_coverage": false,
+            "thresholds": {
+              "lower": 0.31643569293721513,
+              "upper": 0.40305718236709287
+            },
+            "target_risk": 0.1,
+            "target_feasible_on_validation": true
+          }
+        },
+        "n": 1816,
+        "n_mismatch": 908,
+        "n_original": 908,
+        "source_name": "semantics_clip_text_image"
+      },
+      "1": {
+        "forced": {
+          "n": 1816,
+          "threshold": 0.3472078211166776,
+          "accuracy": 0.822136563876652,
+          "precision": 0.7772511848341233,
+          "recall": 0.9030837004405287,
+          "f1": 0.8354559347936831,
+          "specificity": 0.7411894273127754,
+          "roc_auc": 0.9028908478720721,
+          "average_precision": 0.8853950834785561,
+          "confusion_matrix": {
+            "tn": 673,
+            "fp": 235,
+            "fn": 88,
+            "tp": 820
+          }
+        },
+        "selective": {
+          "risk_5pct": {
+            "total": 1816,
+            "accept_count": 7,
+            "flag_count": 1,
+            "abstain_count": 1808,
+            "false_accept_count": 0,
+            "false_flag_count": 1,
+            "true_accept_count": 7,
+            "true_flag_count": 0,
+            "coverage": 0.004405286343612335,
+            "selective_risk": 0.125,
+            "abstention_rate": 0.9955947136563876,
+            "human_review_workload": 0.9961453744493393,
+            "accepted_error_rate": 0.0,
+            "flag_precision": 0.0,
+            "zero_coverage": false,
+            "thresholds": {
+              "lower": 0.302801161074635,
+              "upper": 0.4155235177062919
+            },
+            "target_risk": 0.05,
+            "target_feasible_on_validation": true
+          },
+          "risk_10pct": {
+            "total": 1816,
+            "accept_count": 78,
+            "flag_count": 23,
+            "abstain_count": 1715,
+            "false_accept_count": 2,
+            "false_flag_count": 1,
+            "true_accept_count": 76,
+            "true_flag_count": 22,
+            "coverage": 0.05561674008810573,
+            "selective_risk": 0.0297029702970297,
+            "abstention_rate": 0.9443832599118943,
+            "human_review_workload": 0.9570484581497798,
+            "accepted_error_rate": 0.02564102564102564,
+            "flag_precision": 0.9565217391304348,
+            "zero_coverage": false,
+            "thresholds": {
+              "lower": 0.31643569293721513,
+              "upper": 0.40305718236709287
+            },
+            "target_risk": 0.1,
+            "target_feasible_on_validation": true
+          }
+        },
+        "n": 1816,
+        "n_mismatch": 908,
+        "n_original": 908,
+        "source_name": "semantics_clip_text_text"
+      },
+      "2": {
+        "forced": {
+          "n": 1816,
+          "threshold": 0.3472078211166776,
+          "accuracy": 0.6459251101321586,
+          "precision": 0.600151171579743,
+          "recall": 0.8744493392070485,
+          "f1": 0.7117884356790677,
+          "specificity": 0.41740088105726875,
+          "roc_auc": 0.7623571192920491,
+          "average_precision": 0.7721562083785067,
+          "confusion_matrix": {
+            "tn": 379,
+            "fp": 529,
+            "fn": 114,
+            "tp": 794
+          }
+        },
+        "selective": {
+          "risk_5pct": {
+            "total": 1816,
+            "accept_count": 1,
+            "flag_count": 25,
+            "abstain_count": 1790,
+            "false_accept_count": 0,
+            "false_flag_count": 3,
+            "true_accept_count": 1,
+            "true_flag_count": 22,
+            "coverage": 0.014317180616740088,
+            "selective_risk": 0.11538461538461539,
+            "abstention_rate": 0.98568281938326,
+            "human_review_workload": 0.9994493392070485,
+            "accepted_error_rate": 0.0,
+            "flag_precision": 0.88,
+            "zero_coverage": false,
+            "thresholds": {
+              "lower": 0.302801161074635,
+              "upper": 0.4155235177062919
+            },
+            "target_risk": 0.05,
+            "target_feasible_on_validation": true
+          },
+          "risk_10pct": {
+            "total": 1816,
+            "accept_count": 14,
+            "flag_count": 100,
+            "abstain_count": 1702,
+            "false_accept_count": 0,
+            "false_flag_count": 6,
+            "true_accept_count": 14,
+            "true_flag_count": 94,
+            "coverage": 0.06277533039647577,
+            "selective_risk": 0.05263157894736842,
+            "abstention_rate": 0.9372246696035242,
+            "human_review_workload": 0.9922907488986784,
+            "accepted_error_rate": 0.0,
+            "flag_precision": 0.94,
+            "zero_coverage": false,
+            "thresholds": {
+              "lower": 0.31643569293721513,
+              "upper": 0.40305718236709287
+            },
+            "target_risk": 0.1,
+            "target_feasible_on_validation": true
+          }
+        },
+        "n": 1816,
+        "n_mismatch": 908,
+        "n_original": 908,
+        "source_name": "scene_resnet_place"
+      },
+      "3": {
+        "forced": {
+          "n": 1816,
+          "threshold": 0.3472078211166776,
+          "accuracy": 0.623898678414097,
+          "precision": 0.615859938208033,
+          "recall": 0.6585903083700441,
+          "f1": 0.6365087812666312,
+          "specificity": 0.5892070484581498,
+          "roc_auc": 0.6870039201226494,
+          "average_precision": 0.6901380812180283,
+          "confusion_matrix": {
+            "tn": 535,
+            "fp": 373,
+            "fn": 310,
+            "tp": 598
+          }
+        },
+        "selective": {
+          "risk_5pct": {
+            "total": 1816,
+            "accept_count": 25,
+            "flag_count": 36,
+            "abstain_count": 1755,
+            "false_accept_count": 2,
+            "false_flag_count": 2,
+            "true_accept_count": 23,
+            "true_flag_count": 34,
+            "coverage": 0.03359030837004405,
+            "selective_risk": 0.06557377049180328,
+            "abstention_rate": 0.9664096916299559,
+            "human_review_workload": 0.9862334801762115,
+            "accepted_error_rate": 0.08,
+            "flag_precision": 0.9444444444444444,
+            "zero_coverage": false,
+            "thresholds": {
+              "lower": 0.302801161074635,
+              "upper": 0.4155235177062919
+            },
+            "target_risk": 0.05,
+            "target_feasible_on_validation": true
+          },
+          "risk_10pct": {
+            "total": 1816,
+            "accept_count": 87,
+            "flag_count": 58,
+            "abstain_count": 1671,
+            "false_accept_count": 11,
+            "false_flag_count": 4,
+            "true_accept_count": 76,
+            "true_flag_count": 54,
+            "coverage": 0.07984581497797356,
+            "selective_risk": 0.10344827586206896,
+            "abstention_rate": 0.9201541850220264,
+            "human_review_workload": 0.9520925110132159,
+            "accepted_error_rate": 0.12643678160919541,
+            "flag_precision": 0.9310344827586207,
+            "zero_coverage": false,
+            "thresholds": {
+              "lower": 0.31643569293721513,
+              "upper": 0.40305718236709287
+            },
+            "target_risk": 0.1,
+            "target_feasible_on_validation": true
+          }
+        },
+        "n": 1816,
+        "n_mismatch": 908,
+        "n_original": 908,
+        "source_name": "person_sbert_text_text"
+      }
+    }
+  },
+  "logreg": {
+    "forced": {
+      "n": 7264,
+      "threshold": 0.43772115213030305,
+      "accuracy": 0.6800660792951542,
+      "precision": 0.6583535108958838,
+      "recall": 0.7486233480176211,
+      "f1": 0.7005926307652666,
+      "specificity": 0.6115088105726872,
+      "roc_auc": 0.7528027300161073,
+      "average_precision": 0.7550926030883311,
+      "confusion_matrix": {
+        "tn": 2221,
+        "fp": 1411,
+        "fn": 913,
+        "tp": 2719
+      }
+    },
+    "selective": {
+      "risk_5pct": {
+        "total": 7264,
+        "accept_count": 39,
+        "flag_count": 314,
+        "abstain_count": 6911,
+        "false_accept_count": 2,
+        "false_flag_count": 19,
+        "true_accept_count": 37,
+        "true_flag_count": 295,
+        "coverage": 0.04859581497797357,
+        "selective_risk": 0.059490084985835696,
+        "abstention_rate": 0.9514041850220264,
+        "human_review_workload": 0.9946310572687225,
+        "accepted_error_rate": 0.05128205128205128,
+        "flag_precision": 0.9394904458598726,
+        "zero_coverage": false,
+        "thresholds": {
+          "lower": 0.0979911198023069,
+          "upper": 0.8774365530861467
+        },
+        "target_risk": 0.05,
+        "target_feasible_on_validation": true
+      },
+      "risk_10pct": {
+        "total": 7264,
+        "accept_count": 429,
+        "flag_count": 635,
+        "abstain_count": 6200,
+        "false_accept_count": 39,
+        "false_flag_count": 59,
+        "true_accept_count": 390,
+        "true_flag_count": 576,
+        "coverage": 0.14647577092511013,
+        "selective_risk": 0.09210526315789473,
+        "abstention_rate": 0.8535242290748899,
+        "human_review_workload": 0.9409416299559471,
+        "accepted_error_rate": 0.09090909090909091,
+        "flag_precision": 0.9070866141732283,
+        "zero_coverage": false,
+        "thresholds": {
+          "lower": 0.19709095128292353,
+          "upper": 0.8195396423014527
+        },
+        "target_risk": 0.1,
+        "target_feasible_on_validation": true
+      }
+    },
+    "grid": {
+      "risk_1pct": {
+        "total": 7264,
+        "accept_count": 17,
+        "flag_count": 6,
+        "abstain_count": 7241,
+        "false_accept_count": 2,
+        "false_flag_count": 0,
+        "true_accept_count": 15,
+        "true_flag_count": 6,
+        "coverage": 0.0031662995594713655,
+        "selective_risk": 0.08695652173913043,
+        "abstention_rate": 0.9968337004405287,
+        "human_review_workload": 0.9976596916299559,
+        "accepted_error_rate": 0.11764705882352941,
+        "flag_precision": 1.0,
+        "zero_coverage": false,
+        "thresholds": {
+          "lower": 0.07199048293430815,
+          "upper": 0.98845548385208
+        },
+        "target_risk": 0.01,
+        "target_feasible_on_validation": true
+      },
+      "risk_2pct": {
+        "total": 7264,
+        "accept_count": 17,
+        "flag_count": 6,
+        "abstain_count": 7241,
+        "false_accept_count": 2,
+        "false_flag_count": 0,
+        "true_accept_count": 15,
+        "true_flag_count": 6,
+        "coverage": 0.0031662995594713655,
+        "selective_risk": 0.08695652173913043,
+        "abstention_rate": 0.9968337004405287,
+        "human_review_workload": 0.9976596916299559,
+        "accepted_error_rate": 0.11764705882352941,
+        "flag_precision": 1.0,
+        "zero_coverage": false,
+        "thresholds": {
+          "lower": 0.07199048293430815,
+          "upper": 0.98845548385208
+        },
+        "target_risk": 0.02,
+        "target_feasible_on_validation": true
+      },
+      "risk_3pct": {
+        "total": 7264,
+        "accept_count": 17,
+        "flag_count": 69,
+        "abstain_count": 7178,
+        "false_accept_count": 2,
+        "false_flag_count": 2,
+        "true_accept_count": 15,
+        "true_flag_count": 67,
+        "coverage": 0.01183920704845815,
+        "selective_risk": 0.046511627906976744,
+        "abstention_rate": 0.9881607929515418,
+        "human_review_workload": 0.9976596916299559,
+        "accepted_error_rate": 0.11764705882352941,
+        "flag_precision": 0.9710144927536232,
+        "zero_coverage": false,
+        "thresholds": {
+          "lower": 0.07199048293430815,
+          "upper": 0.9411093471294647
+        },
+        "target_risk": 0.03,
+        "target_feasible_on_validation": true
+      },
+      "risk_5pct": {
+        "total": 7264,
+        "accept_count": 39,
+        "flag_count": 314,
+        "abstain_count": 6911,
+        "false_accept_count": 2,
+        "false_flag_count": 19,
+        "true_accept_count": 37,
+        "true_flag_count": 295,
+        "coverage": 0.04859581497797357,
+        "selective_risk": 0.059490084985835696,
+        "abstention_rate": 0.9514041850220264,
+        "human_review_workload": 0.9946310572687225,
+        "accepted_error_rate": 0.05128205128205128,
+        "flag_precision": 0.9394904458598726,
+        "zero_coverage": false,
+        "thresholds": {
+          "lower": 0.0979911198023069,
+          "upper": 0.8774365530861467
+        },
+        "target_risk": 0.05,
+        "target_feasible_on_validation": true
+      },
+      "risk_7.5pct": {
+        "total": 7264,
+        "accept_count": 212,
+        "flag_count": 363,
+        "abstain_count": 6689,
+        "false_accept_count": 17,
+        "false_flag_count": 22,
+        "true_accept_count": 195,
+        "true_flag_count": 341,
+        "coverage": 0.07915748898678414,
+        "selective_risk": 0.06782608695652174,
+        "abstention_rate": 0.9208425110132159,
+        "human_review_workload": 0.9708149779735683,
+        "accepted_error_rate": 0.08018867924528301,
+        "flag_precision": 0.9393939393939394,
+        "zero_coverage": false,
+        "thresholds": {
+          "lower": 0.1612577252833261,
+          "upper": 0.8663804927938225
+        },
+        "target_risk": 0.075,
+        "target_feasible_on_validation": true
+      },
+      "risk_10pct": {
+        "total": 7264,
+        "accept_count": 429,
+        "flag_count": 635,
+        "abstain_count": 6200,
+        "false_accept_count": 39,
+        "false_flag_count": 59,
+        "true_accept_count": 390,
+        "true_flag_count": 576,
+        "coverage": 0.14647577092511013,
+        "selective_risk": 0.09210526315789473,
+        "abstention_rate": 0.8535242290748899,
+        "human_review_workload": 0.9409416299559471,
+        "accepted_error_rate": 0.09090909090909091,
+        "flag_precision": 0.9070866141732283,
+        "zero_coverage": false,
+        "thresholds": {
+          "lower": 0.19709095128292353,
+          "upper": 0.8195396423014527
+        },
+        "target_risk": 0.1,
+        "target_feasible_on_validation": true
+      },
+      "risk_15pct": {
+        "total": 7264,
+        "accept_count": 892,
+        "flag_count": 1018,
+        "abstain_count": 5354,
+        "false_accept_count": 143,
+        "false_flag_count": 138,
+        "true_accept_count": 749,
+        "true_flag_count": 880,
+        "coverage": 0.26294052863436124,
+        "selective_risk": 0.14712041884816754,
+        "abstention_rate": 0.7370594713656388,
+        "human_review_workload": 0.8772026431718062,
+        "accepted_error_rate": 0.16031390134529147,
+        "flag_precision": 0.8644400785854617,
+        "zero_coverage": false,
+        "thresholds": {
+          "lower": 0.2537898511464279,
+          "upper": 0.7593909284683014
+        },
+        "target_risk": 0.15,
+        "target_feasible_on_validation": true
+      },
+      "risk_20pct": {
+        "total": 7264,
+        "accept_count": 1427,
+        "flag_count": 1679,
+        "abstain_count": 4158,
+        "false_accept_count": 292,
+        "false_flag_count": 321,
+        "true_accept_count": 1135,
+        "true_flag_count": 1358,
+        "coverage": 0.4275881057268722,
+        "selective_risk": 0.19735994848679975,
+        "abstention_rate": 0.5724118942731278,
+        "human_review_workload": 0.8035517621145375,
+        "accepted_error_rate": 0.204625087596356,
+        "flag_precision": 0.8088147706968434,
+        "zero_coverage": false,
+        "thresholds": {
+          "lower": 0.3029745713305749,
+          "upper": 0.6666722189883332
+        },
+        "target_risk": 0.2,
+        "target_feasible_on_validation": true
+      }
+    },
+    "aurc": 0.21416109737856615,
+    "risk_at_full_coverage": 0.31993392070484583,
+    "subgroups": {
+      "0": {
+        "forced": {
+          "n": 1816,
+          "threshold": 0.43772115213030305,
+          "accuracy": 0.552863436123348,
+          "precision": 0.5467836257309941,
+          "recall": 0.6178414096916299,
+          "f1": 0.580144777662875,
+          "specificity": 0.4878854625550661,
+          "roc_auc": 0.5557101340992451,
+          "average_precision": 0.5157696493596683,
+          "confusion_matrix": {
+            "tn": 443,
+            "fp": 465,
+            "fn": 347,
+            "tp": 561
+          }
+        },
+        "selective": {
+          "risk_5pct": {
+            "total": 1816,
+            "accept_count": 3,
+            "flag_count": 5,
+            "abstain_count": 1808,
+            "false_accept_count": 1,
+            "false_flag_count": 4,
+            "true_accept_count": 2,
+            "true_flag_count": 1,
+            "coverage": 0.004405286343612335,
+            "selective_risk": 0.625,
+            "abstention_rate": 0.9955947136563876,
+            "human_review_workload": 0.9983480176211453,
+            "accepted_error_rate": 0.3333333333333333,
+            "flag_precision": 0.2,
+            "zero_coverage": false,
+            "thresholds": {
+              "lower": 0.0979911198023069,
+              "upper": 0.8774365530861467
+            },
+            "target_risk": 0.05,
+            "target_feasible_on_validation": true
+          },
+          "risk_10pct": {
+            "total": 1816,
+            "accept_count": 51,
+            "flag_count": 26,
+            "abstain_count": 1739,
+            "false_accept_count": 10,
+            "false_flag_count": 17,
+            "true_accept_count": 41,
+            "true_flag_count": 9,
+            "coverage": 0.042400881057268726,
+            "selective_risk": 0.35064935064935066,
+            "abstention_rate": 0.9575991189427313,
+            "human_review_workload": 0.9719162995594713,
+            "accepted_error_rate": 0.19607843137254902,
+            "flag_precision": 0.34615384615384615,
+            "zero_coverage": false,
+            "thresholds": {
+              "lower": 0.19709095128292353,
+              "upper": 0.8195396423014527
+            },
+            "target_risk": 0.1,
+            "target_feasible_on_validation": true
+          }
+        },
+        "n": 1816,
+        "n_mismatch": 908,
+        "n_original": 908,
+        "source_name": "semantics_clip_text_image"
+      },
+      "1": {
+        "forced": {
+          "n": 1816,
+          "threshold": 0.43772115213030305,
+          "accuracy": 0.8259911894273128,
+          "precision": 0.7835249042145593,
+          "recall": 0.9008810572687225,
+          "f1": 0.8381147540983606,
+          "specificity": 0.751101321585903,
+          "roc_auc": 0.911763278930311,
+          "average_precision": 0.9065581629818097,
+          "confusion_matrix": {
+            "tn": 682,
+            "fp": 226,
+            "fn": 90,
+            "tp": 818
+          }
+        },
+        "selective": {
+          "risk_5pct": {
+            "total": 1816,
+            "accept_count": 10,
+            "flag_count": 99,
+            "abstain_count": 1707,
+            "false_accept_count": 0,
+            "false_flag_count": 3,
+            "true_accept_count": 10,
+            "true_flag_count": 96,
+            "coverage": 0.06002202643171806,
+            "selective_risk": 0.027522935779816515,
+            "abstention_rate": 0.9399779735682819,
+            "human_review_workload": 0.9944933920704846,
+            "accepted_error_rate": 0.0,
+            "flag_precision": 0.9696969696969697,
+            "zero_coverage": false,
+            "thresholds": {
+              "lower": 0.0979911198023069,
+              "upper": 0.8774365530861467
+            },
+            "target_risk": 0.05,
+            "target_feasible_on_validation": true
+          },
+          "risk_10pct": {
+            "total": 1816,
+            "accept_count": 151,
+            "flag_count": 243,
+            "abstain_count": 1422,
+            "false_accept_count": 6,
+            "false_flag_count": 8,
+            "true_accept_count": 145,
+            "true_flag_count": 235,
+            "coverage": 0.21696035242290748,
+            "selective_risk": 0.03553299492385787,
+            "abstention_rate": 0.7830396475770925,
+            "human_review_workload": 0.9168502202643172,
+            "accepted_error_rate": 0.039735099337748346,
+            "flag_precision": 0.9670781893004116,
+            "zero_coverage": false,
+            "thresholds": {
+              "lower": 0.19709095128292353,
+              "upper": 0.8195396423014527
+            },
+            "target_risk": 0.1,
+            "target_feasible_on_validation": true
+          }
+        },
+        "n": 1816,
+        "n_mismatch": 908,
+        "n_original": 908,
+        "source_name": "semantics_clip_text_text"
+      },
+      "2": {
+        "forced": {
+          "n": 1816,
+          "threshold": 0.43772115213030305,
+          "accuracy": 0.6916299559471366,
+          "precision": 0.6650853889943074,
+          "recall": 0.7720264317180616,
+          "f1": 0.7145769622833843,
+          "specificity": 0.6112334801762115,
+          "roc_auc": 0.783790438393914,
+          "average_precision": 0.7952717303089004,
+          "confusion_matrix": {
+            "tn": 555,
+            "fp": 353,
+            "fn": 207,
+            "tp": 701
+          }
+        },
+        "selective": {
+          "risk_5pct": {
+            "total": 1816,
+            "accept_count": 4,
+            "flag_count": 126,
+            "abstain_count": 1686,
+            "false_accept_count": 0,
+            "false_flag_count": 7,
+            "true_accept_count": 4,
+            "true_flag_count": 119,
+            "coverage": 0.07158590308370044,
+            "selective_risk": 0.05384615384615385,
+            "abstention_rate": 0.9284140969162996,
+            "human_review_workload": 0.9977973568281938,
+            "accepted_error_rate": 0.0,
+            "flag_precision": 0.9444444444444444,
+            "zero_coverage": false,
+            "thresholds": {
+              "lower": 0.0979911198023069,
+              "upper": 0.8774365530861467
+            },
+            "target_risk": 0.05,
+            "target_feasible_on_validation": true
+          },
+          "risk_10pct": {
+            "total": 1816,
+            "accept_count": 101,
+            "flag_count": 228,
+            "abstain_count": 1487,
+            "false_accept_count": 6,
+            "false_flag_count": 20,
+            "true_accept_count": 95,
+            "true_flag_count": 208,
+            "coverage": 0.18116740088105726,
+            "selective_risk": 0.0790273556231003,
+            "abstention_rate": 0.8188325991189427,
+            "human_review_workload": 0.9443832599118943,
+            "accepted_error_rate": 0.0594059405940594,
+            "flag_precision": 0.9122807017543859,
+            "zero_coverage": false,
+            "thresholds": {
+              "lower": 0.19709095128292353,
+              "upper": 0.8195396423014527
+            },
+            "target_risk": 0.1,
+            "target_feasible_on_validation": true
+          }
+        },
+        "n": 1816,
+        "n_mismatch": 908,
+        "n_original": 908,
+        "source_name": "scene_resnet_place"
+      },
+      "3": {
+        "forced": {
+          "n": 1816,
+          "threshold": 0.43772115213030305,
+          "accuracy": 0.6497797356828194,
+          "precision": 0.6351888667992047,
+          "recall": 0.7037444933920705,
+          "f1": 0.6677115987460814,
+          "specificity": 0.5958149779735683,
+          "roc_auc": 0.7043000058219644,
+          "average_precision": 0.7107396348539861,
+          "confusion_matrix": {
+            "tn": 541,
+            "fp": 367,
+            "fn": 269,
+            "tp": 639
+          }
+        },
+        "selective": {
+          "risk_5pct": {
+            "total": 1816,
+            "accept_count": 22,
+            "flag_count": 84,
+            "abstain_count": 1710,
+            "false_accept_count": 1,
+            "false_flag_count": 5,
+            "true_accept_count": 21,
+            "true_flag_count": 79,
+            "coverage": 0.05837004405286344,
+            "selective_risk": 0.05660377358490566,
+            "abstention_rate": 0.9416299559471366,
+            "human_review_workload": 0.987885462555066,
+            "accepted_error_rate": 0.045454545454545456,
+            "flag_precision": 0.9404761904761905,
+            "zero_coverage": false,
+            "thresholds": {
+              "lower": 0.0979911198023069,
+              "upper": 0.8774365530861467
+            },
+            "target_risk": 0.05,
+            "target_feasible_on_validation": true
+          },
+          "risk_10pct": {
+            "total": 1816,
+            "accept_count": 126,
+            "flag_count": 138,
+            "abstain_count": 1552,
+            "false_accept_count": 17,
+            "false_flag_count": 14,
+            "true_accept_count": 109,
+            "true_flag_count": 124,
+            "coverage": 0.14537444933920704,
+            "selective_risk": 0.11742424242424243,
+            "abstention_rate": 0.8546255506607929,
+            "human_review_workload": 0.9306167400881057,
+            "accepted_error_rate": 0.1349206349206349,
+            "flag_precision": 0.8985507246376812,
+            "zero_coverage": false,
+            "thresholds": {
+              "lower": 0.19709095128292353,
+              "upper": 0.8195396423014527
+            },
+            "target_risk": 0.1,
+            "target_feasible_on_validation": true
+          }
+        },
+        "n": 1816,
+        "n_mismatch": 908,
+        "n_original": 908,
+        "source_name": "person_sbert_text_text"
+      }
+    },
+    "probability_quality": {
+      "raw": {
+        "brier_score": 0.20147110032000107,
+        "ece": 0.022054782156236886,
+        "ece_bins": 15
+      },
+      "platt_candidate": {
+        "brier_score": 0.20156860242713237,
+        "ece": 0.021761919260936277,
+        "ece_bins": 15
+      },
+      "used_for_decisions": "platt_candidate"
+    }
+  }
+}

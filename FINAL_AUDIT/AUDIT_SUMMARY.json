@@ -1,0 +1,185 @@
+{
+  "project": "ContextCheck — Evidence-Aware Image-Caption Mismatch Triage",
+  "author": "Chathurika Ralapanawa",
+  "course": "CSC-761-DT1 — Advanced Artificial Intelligence",
+  "assignment": "Assignment 4 — Final Project",
+  "audit_date": "2026-12-06",
+  "overall_status": "NOT READY FOR SUBMISSION",
+  "scientific_status": "PASS WITH DISCLOSED LIMITATIONS",
+  "technical_status": "PASS",
+  "submission_status": "BLOCKED BY MISSING REQUIRED DELIVERABLES",
+  "severity_counts": {
+    "critical": 0,
+    "major": 4,
+    "minor_found": 4,
+    "minor_corrected": 4
+  },
+  "verification": {
+    "result_comparisons_total": 314,
+    "result_comparisons_passed": 314,
+    "result_comparisons_failed": 0,
+    "absolute_tolerance": 1e-10,
+    "bootstrap_resamples": 1000,
+    "bootstrap_max_absolute_difference": 1.1102230246251565e-16,
+    "saved_score_reproduction_max_abs_difference": {
+      "cosine": 5.551115123125783e-17,
+      "logreg": 2.220446049250313e-16
+    },
+    "tests": {
+      "command": ".\\.venv\\Scripts\\python.exe -m pytest -q -W ignore",
+      "passed": 63,
+      "failed": 0,
+      "seconds": 20.24
+    }
+  },
+  "independently_verified_results": {
+    "test": {
+      "cosine": {
+        "accuracy": 0.6522577092511013,
+        "precision": 0.6240466576940332,
+        "recall": 0.7659691629955947,
+        "f1": 0.6877626699629172,
+        "specificity": 0.538546255506608,
+        "roc_auc": 0.7196802255768596,
+        "average_precision": 0.7142629743326085,
+        "confusion_matrix": {
+          "tn": 1956,
+          "fp": 1676,
+          "fn": 850,
+          "tp": 2782
+        }
+      },
+      "logreg": {
+        "accuracy": 0.6800660792951542,
+        "precision": 0.6583535108958838,
+        "recall": 0.7486233480176211,
+        "f1": 0.7005926307652667,
+        "specificity": 0.6115088105726872,
+        "roc_auc": 0.7528027300161073,
+        "average_precision": 0.7550926030883311,
+        "confusion_matrix": {
+          "tn": 2221,
+          "fp": 1411,
+          "fn": 913,
+          "tp": 2719
+        }
+      },
+      "selective": {
+        "cosine_5pct": {
+          "coverage": 0.013215859030837005,
+          "selective_risk": 0.09375,
+          "human_review_workload": 0.9953193832599119,
+          "accept": 34,
+          "flag": 62,
+          "abstain": 7168
+        },
+        "logreg_5pct": {
+          "coverage": 0.04859581497797357,
+          "selective_risk": 0.059490084985835696,
+          "human_review_workload": 0.9946310572687225,
+          "accept": 39,
+          "flag": 314,
+          "abstain": 6911
+        },
+        "cosine_10pct": {
+          "coverage": 0.050798458149779735,
+          "selective_risk": 0.07588075880758807,
+          "human_review_workload": 0.9743942731277533,
+          "accept": 186,
+          "flag": 183,
+          "abstain": 6895
+        },
+        "logreg_10pct": {
+          "coverage": 0.14647577092511013,
+          "selective_risk": 0.09210526315789473,
+          "human_review_workload": 0.9409416299559471,
+          "automatic_acceptance": 0.059058370044052864,
+          "accept": 429,
+          "flag": 635,
+          "abstain": 6200
+        }
+      }
+    },
+    "logreg_calibration": {
+      "validation_raw_brier": 0.20441676506481865,
+      "validation_raw_ece": 0.020629289298753968,
+      "validation_platt_brier": 0.20437515544362886,
+      "validation_platt_ece": 0.019676353517350472,
+      "test_raw_brier": 0.20147110032000107,
+      "test_raw_ece": 0.022054782156236886,
+      "test_platt_brier": 0.20156860242713237,
+      "test_platt_ece": 0.021761919260936277
+    }
+  },
+  "dataset_integrity": {
+    "annotation_total": 85360,
+    "caption_pair_groups": 42680,
+    "duplicate_annotations": 0,
+    "malformed_pair_groups": 0,
+    "cross_split_caption_overlap": 0,
+    "cross_split_image_overlap": 0,
+    "missing_embedding_joins": 0,
+    "invalid_or_nonfinite_or_zero_embeddings": 0,
+    "embedding_dimension": 512,
+    "within_split_extra_image_reuse_rows": {
+      "train": 11196,
+      "val": 1081,
+      "test": 1117
+    },
+    "similarity_score_label_separation": true,
+    "all_six_pinned_checksums_match": true
+  },
+  "reproducibility": {
+    "seed": 761,
+    "selected_c": 0.01,
+    "final_fit_iterations": 26,
+    "final_fit_converged": true,
+    "frozen_config_sha256": "d8d2760bc5c6098aed0e2d5efc818909ef867c6fdf0a918ee6ca49161aeef631",
+    "frozen_hash_matches_file": true,
+    "settings_frozen_before_test_load": true,
+    "archived_and_current_scientific_settings_match": true,
+    "archived_and_current_test_metrics_match": true,
+    "historical_test_cosine_auc_was_previously_explored": true
+  },
+  "requirements": {
+    "professor_feedback_addressed": "PASS_WITH_CAVEAT",
+    "selective_comparison_implemented": true,
+    "selectivenet_implemented": false,
+    "selectivenet_discussed": true,
+    "forced_vs_selective_metrics_complete": true,
+    "report_content_complete": "PARTIAL",
+    "code_repository_complete": "PARTIAL",
+    "presentation_complete": "NOT VERIFIED — MISSING"
+  },
+  "corrected_defects": [
+    "REPORT_EVIDENCE.md LR test recall narrative corrected from 0.748568 to 0.748623.",
+    "Figure 3 confusion-matrix subtitle clipping corrected.",
+    "Figure 5 low-coverage annotation overlap corrected.",
+    "Figure 8 subgroup-label crowding corrected."
+  ],
+  "major_blockers": [
+    "Final single-PDF report is unavailable.",
+    "Presentation slides and recorded 10–12 minute presentation are unavailable.",
+    "Required pipeline/architecture diagram is missing from the report draft.",
+    "Clean submission repository/package has not been assembled."
+  ],
+  "scientific_limitations": [
+    "Within-split image reuse is not modeled as a separate bootstrap cluster.",
+    "Both 5% validation-risk targets exceed 5% observed risk on test.",
+    "Logistic regression improves most classification metrics but lowers recall.",
+    "Platt recalibration improves test ECE while slightly worsening test Brier.",
+    "The 10% coverage increase is not an equal-observed-risk comparison.",
+    "Subgroup 5% operating-point risks are unstable at very low coverage.",
+    "Balanced benchmark prevalence does not represent deployment prevalence.",
+    "Dataset redistribution permission is unconfirmed."
+  ],
+  "unavailable_or_unverified": [
+    "ContextCheck_Final_Report.pdf",
+    "ContextCheck_Final_Report.docx",
+    "ContextCheck_Presentation_Redesigned.pptx",
+    "Recorded presentation",
+    "Direct publisher page access for Gneiting and Raftery (DOI metadata verified separately)"
+  ],
+  "submission_ready": false,
+  "next_checkpoint": "Clean submission repository packaging after final PDF, architecture diagram, slides and recording are created."
+}

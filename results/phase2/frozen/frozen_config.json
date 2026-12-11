@@ -1,0 +1,531 @@
+{
+  "frozen_at": "2026-12-06T19:33:49+00:00",
+  "seed": 761,
+  "experiment_config": {
+    "seed": 761,
+    "embedding_dimension": 512,
+    "expected_counts": [
+      [
+        "train",
+        71072
+      ],
+      [
+        "val",
+        7024
+      ],
+      [
+        "test",
+        7264
+      ]
+    ],
+    "c_grid": [
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "cv_folds": 3,
+    "max_iter": 1000,
+    "primary_risk_targets": [
+      0.05,
+      0.1
+    ],
+    "risk_target_grid": [
+      0.01,
+      0.02,
+      0.03,
+      0.05,
+      0.075,
+      0.1,
+      0.15,
+      0.2
+    ],
+    "ece_bins": 15,
+    "bootstrap_resamples": 1000,
+    "figure_dpi": 300,
+    "make_figures": true
+  },
+  "feature_layout": {
+    "blocks": [
+      "abs_diff(u,v)",
+      "u*v",
+      "cosine(u,v)"
+    ],
+    "dimensions": [
+      512,
+      512,
+      1
+    ],
+    "total": 1025,
+    "inputs": "L2-normalized CLIP image and text embeddings only"
+  },
+  "logistic_regression": {
+    "selected_C": 0.01,
+    "config": {
+      "model": "StandardScaler + LogisticRegression",
+      "penalty": "l2",
+      "solver": "lbfgs",
+      "max_iter": 1000,
+      "random_state": 761,
+      "c_grid": [
+        0.01,
+        0.1,
+        1.0,
+        10.0
+      ],
+      "cv": "GroupKFold(n_splits=3) grouped by caption pair id",
+      "selection_criterion": "lowest pooled out-of-fold log-loss; ties to smaller C",
+      "class_weight": null
+    },
+    "platt": {
+      "slope": 0.9186072669898736,
+      "intercept": -0.0011151556372056897,
+      "adopted": true
+    },
+    "model_file": "models/logreg_pipeline.joblib",
+    "model_sha256": "469ac50e671ae88fac8fc6fc54959f6a59001d2cf591cd4056898e429ea891b5"
+  },
+  "methods": {
+    "cosine_baseline": {
+      "forced": {
+        "threshold": 0.3472078211166776,
+        "criterion": "maximize validation balanced accuracy; predict mismatch when score >= threshold",
+        "validation_balanced_accuracy": 0.6484908883826879
+      },
+      "selections": {
+        "risk_1pct": {
+          "target_risk": 0.01,
+          "feasible": true,
+          "thresholds": {
+            "lower": 0.3018745724788522,
+            "upper": 0.44540896615723885
+          },
+          "validation_metrics": {
+            "total": 7024,
+            "accept_count": 25,
+            "flag_count": 5,
+            "abstain_count": 6994,
+            "false_accept_count": 0,
+            "false_flag_count": 0,
+            "true_accept_count": 25,
+            "true_flag_count": 5,
+            "coverage": 0.004271070615034169,
+            "selective_risk": 0.0,
+            "abstention_rate": 0.9957289293849658,
+            "human_review_workload": 0.9964407744874715,
+            "accepted_error_rate": 0.0,
+            "flag_precision": 1.0,
+            "zero_coverage": false
+          },
+          "note": "Maximum validation coverage subject to the empirical risk constraint."
+        },
+        "risk_2pct": {
+          "target_risk": 0.02,
+          "feasible": true,
+          "thresholds": {
+            "lower": 0.3018745724788522,
+            "upper": 0.44540896615723885
+          },
+          "validation_metrics": {
+            "total": 7024,
+            "accept_count": 25,
+            "flag_count": 5,
+            "abstain_count": 6994,
+            "false_accept_count": 0,
+            "false_flag_count": 0,
+            "true_accept_count": 25,
+            "true_flag_count": 5,
+            "coverage": 0.004271070615034169,
+            "selective_risk": 0.0,
+            "abstention_rate": 0.9957289293849658,
+            "human_review_workload": 0.9964407744874715,
+            "accepted_error_rate": 0.0,
+            "flag_precision": 1.0,
+            "zero_coverage": false
+          },
+          "note": "Maximum validation coverage subject to the empirical risk constraint."
+        },
+        "risk_3pct": {
+          "target_risk": 0.03,
+          "feasible": true,
+          "thresholds": {
+            "lower": 0.3018745724788522,
+            "upper": 0.4296404239607448
+          },
+          "validation_metrics": {
+            "total": 7024,
+            "accept_count": 25,
+            "flag_count": 14,
+            "abstain_count": 6985,
+            "false_accept_count": 0,
+            "false_flag_count": 1,
+            "true_accept_count": 25,
+            "true_flag_count": 13,
+            "coverage": 0.005552391799544419,
+            "selective_risk": 0.02564102564102564,
+            "abstention_rate": 0.9944476082004556,
+            "human_review_workload": 0.9964407744874715,
+            "accepted_error_rate": 0.0,
+            "flag_precision": 0.9285714285714286,
+            "zero_coverage": false
+          },
+          "note": "Maximum validation coverage subject to the empirical risk constraint."
+        },
+        "risk_5pct": {
+          "target_risk": 0.05,
+          "feasible": true,
+          "thresholds": {
+            "lower": 0.302801161074635,
+            "upper": 0.4155235177062919
+          },
+          "validation_metrics": {
+            "total": 7024,
+            "accept_count": 31,
+            "flag_count": 40,
+            "abstain_count": 6953,
+            "false_accept_count": 1,
+            "false_flag_count": 2,
+            "true_accept_count": 30,
+            "true_flag_count": 38,
+            "coverage": 0.010108200455580866,
+            "selective_risk": 0.04225352112676056,
+            "abstention_rate": 0.9898917995444191,
+            "human_review_workload": 0.9955865603644647,
+            "accepted_error_rate": 0.03225806451612903,
+            "flag_precision": 0.95,
+            "zero_coverage": false
+          },
+          "note": "Maximum validation coverage subject to the empirical risk constraint."
+        },
+        "risk_7.5pct": {
+          "target_risk": 0.075,
+          "feasible": true,
+          "thresholds": {
+            "lower": 0.302801161074635,
+            "upper": 0.4064530862918352
+          },
+          "validation_metrics": {
+            "total": 7024,
+            "accept_count": 31,
+            "flag_count": 117,
+            "abstain_count": 6876,
+            "false_accept_count": 1,
+            "false_flag_count": 10,
+            "true_accept_count": 30,
+            "true_flag_count": 107,
+            "coverage": 0.021070615034168565,
+            "selective_risk": 0.07432432432432433,
+            "abstention_rate": 0.9789293849658315,
+            "human_review_workload": 0.9955865603644647,
+            "accepted_error_rate": 0.03225806451612903,
+            "flag_precision": 0.9145299145299145,
+            "zero_coverage": false
+          },
+          "note": "Maximum validation coverage subject to the empirical risk constraint."
+        },
+        "risk_10pct": {
+          "target_risk": 0.1,
+          "feasible": true,
+          "thresholds": {
+            "lower": 0.31643569293721513,
+            "upper": 0.40305718236709287
+          },
+          "validation_metrics": {
+            "total": 7024,
+            "accept_count": 162,
+            "flag_count": 171,
+            "abstain_count": 6691,
+            "false_accept_count": 15,
+            "false_flag_count": 18,
+            "true_accept_count": 147,
+            "true_flag_count": 153,
+            "coverage": 0.04740888382687927,
+            "selective_risk": 0.0990990990990991,
+            "abstention_rate": 0.9525911161731208,
+            "human_review_workload": 0.9769362186788155,
+            "accepted_error_rate": 0.09259259259259259,
+            "flag_precision": 0.8947368421052632,
+            "zero_coverage": false
+          },
+          "note": "Maximum validation coverage subject to the empirical risk constraint."
+        },
+        "risk_15pct": {
+          "target_risk": 0.15,
+          "feasible": true,
+          "thresholds": {
+            "lower": 0.3284665238459756,
+            "upper": 0.3869447640726965
+          },
+          "validation_metrics": {
+            "total": 7024,
+            "accept_count": 657,
+            "flag_count": 578,
+            "abstain_count": 5789,
+            "false_accept_count": 100,
+            "false_flag_count": 85,
+            "true_accept_count": 557,
+            "true_flag_count": 493,
+            "coverage": 0.1758257403189066,
+            "selective_risk": 0.14979757085020243,
+            "abstention_rate": 0.8241742596810934,
+            "human_review_workload": 0.9064635535307517,
+            "accepted_error_rate": 0.15220700152207,
+            "flag_precision": 0.8529411764705882,
+            "zero_coverage": false
+          },
+          "note": "Maximum validation coverage subject to the empirical risk constraint."
+        },
+        "risk_20pct": {
+          "target_risk": 0.2,
+          "feasible": true,
+          "thresholds": {
+            "lower": 0.3361688324058707,
+            "upper": 0.37650156374880606
+          },
+          "validation_metrics": {
+            "total": 7024,
+            "accept_count": 1278,
+            "flag_count": 1037,
+            "abstain_count": 4709,
+            "false_accept_count": 267,
+            "false_flag_count": 196,
+            "true_accept_count": 1011,
+            "true_flag_count": 841,
+            "coverage": 0.32958428246013666,
+            "selective_risk": 0.2,
+            "abstention_rate": 0.6704157175398633,
+            "human_review_workload": 0.8180523917995444,
+            "accepted_error_rate": 0.20892018779342722,
+            "flag_precision": 0.81099324975892,
+            "zero_coverage": false
+          },
+          "note": "Maximum validation coverage subject to the empirical risk constraint."
+        }
+      },
+      "score_definition": "(1 - cosine_similarity) / 2; ranking score, not a probability"
+    },
+    "logreg": {
+      "forced": {
+        "threshold": 0.43772115213030305,
+        "criterion": "maximize validation balanced accuracy; predict mismatch when score >= threshold",
+        "validation_balanced_accuracy": 0.6748291571753986
+      },
+      "selections": {
+        "risk_1pct": {
+          "target_risk": 0.01,
+          "feasible": true,
+          "thresholds": {
+            "lower": 0.07199048293430815,
+            "upper": 0.98845548385208
+          },
+          "validation_metrics": {
+            "total": 7024,
+            "accept_count": 13,
+            "flag_count": 6,
+            "abstain_count": 7005,
+            "false_accept_count": 0,
+            "false_flag_count": 0,
+            "true_accept_count": 13,
+            "true_flag_count": 6,
+            "coverage": 0.00270501138952164,
+            "selective_risk": 0.0,
+            "abstention_rate": 0.9972949886104784,
+            "human_review_workload": 0.9981492027334852,
+            "accepted_error_rate": 0.0,
+            "flag_precision": 1.0,
+            "zero_coverage": false
+          },
+          "note": "Maximum validation coverage subject to the empirical risk constraint."
+        },
+        "risk_2pct": {
+          "target_risk": 0.02,
+          "feasible": true,
+          "thresholds": {
+            "lower": 0.07199048293430815,
+            "upper": 0.98845548385208
+          },
+          "validation_metrics": {
+            "total": 7024,
+            "accept_count": 13,
+            "flag_count": 6,
+            "abstain_count": 7005,
+            "false_accept_count": 0,
+            "false_flag_count": 0,
+            "true_accept_count": 13,
+            "true_flag_count": 6,
+            "coverage": 0.00270501138952164,
+            "selective_risk": 0.0,
+            "abstention_rate": 0.9972949886104784,
+            "human_review_workload": 0.9981492027334852,
+            "accepted_error_rate": 0.0,
+            "flag_precision": 1.0,
+            "zero_coverage": false
+          },
+          "note": "Maximum validation coverage subject to the empirical risk constraint."
+        },
+        "risk_3pct": {
+          "target_risk": 0.03,
+          "feasible": true,
+          "thresholds": {
+            "lower": 0.07199048293430815,
+            "upper": 0.9411093471294647
+          },
+          "validation_metrics": {
+            "total": 7024,
+            "accept_count": 13,
+            "flag_count": 56,
+            "abstain_count": 6955,
+            "false_accept_count": 0,
+            "false_flag_count": 2,
+            "true_accept_count": 13,
+            "true_flag_count": 54,
+            "coverage": 0.009823462414578588,
+            "selective_risk": 0.028985507246376812,
+            "abstention_rate": 0.9901765375854215,
+            "human_review_workload": 0.9981492027334852,
+            "accepted_error_rate": 0.0,
+            "flag_precision": 0.9642857142857143,
+            "zero_coverage": false
+          },
+          "note": "Maximum validation coverage subject to the empirical risk constraint."
+        },
+        "risk_5pct": {
+          "target_risk": 0.05,
+          "feasible": true,
+          "thresholds": {
+            "lower": 0.0979911198023069,
+            "upper": 0.8774365530861467
+          },
+          "validation_metrics": {
+            "total": 7024,
+            "accept_count": 34,
+            "flag_count": 295,
+            "abstain_count": 6695,
+            "false_accept_count": 1,
+            "false_flag_count": 15,
+            "true_accept_count": 33,
+            "true_flag_count": 280,
+            "coverage": 0.04683940774487472,
+            "selective_risk": 0.0486322188449848,
+            "abstention_rate": 0.9531605922551253,
+            "human_review_workload": 0.9951594533029613,
+            "accepted_error_rate": 0.029411764705882353,
+            "flag_precision": 0.9491525423728814,
+            "zero_coverage": false
+          },
+          "note": "Maximum validation coverage subject to the empirical risk constraint."
+        },
+        "risk_7.5pct": {
+          "target_risk": 0.075,
+          "feasible": true,
+          "thresholds": {
+            "lower": 0.1612577252833261,
+            "upper": 0.8663804927938225
+          },
+          "validation_metrics": {
+            "total": 7024,
+            "accept_count": 235,
+            "flag_count": 357,
+            "abstain_count": 6432,
+            "false_accept_count": 21,
+            "false_flag_count": 23,
+            "true_accept_count": 214,
+            "true_flag_count": 334,
+            "coverage": 0.08428246013667426,
+            "selective_risk": 0.07432432432432433,
+            "abstention_rate": 0.9157175398633257,
+            "human_review_workload": 0.9665432801822323,
+            "accepted_error_rate": 0.08936170212765958,
+            "flag_precision": 0.9355742296918768,
+            "zero_coverage": false
+          },
+          "note": "Maximum validation coverage subject to the empirical risk constraint."
+        },
+        "risk_10pct": {
+          "target_risk": 0.1,
+          "feasible": true,
+          "thresholds": {
+            "lower": 0.19709095128292353,
+            "upper": 0.8195396423014527
+          },
+          "validation_metrics": {
+            "total": 7024,
+            "accept_count": 404,
+            "flag_count": 616,
+            "abstain_count": 6004,
+            "false_accept_count": 46,
+            "false_flag_count": 56,
+            "true_accept_count": 358,
+            "true_flag_count": 560,
+            "coverage": 0.14521640091116172,
+            "selective_risk": 0.1,
+            "abstention_rate": 0.8547835990888383,
+            "human_review_workload": 0.9424829157175398,
+            "accepted_error_rate": 0.11386138613861387,
+            "flag_precision": 0.9090909090909091,
+            "zero_coverage": false
+          },
+          "note": "Maximum validation coverage subject to the empirical risk constraint."
+        },
+        "risk_15pct": {
+          "target_risk": 0.15,
+          "feasible": true,
+          "thresholds": {
+            "lower": 0.2537898511464279,
+            "upper": 0.7593909284683014
+          },
+          "validation_metrics": {
+            "total": 7024,
+            "accept_count": 849,
+            "flag_count": 971,
+            "abstain_count": 5204,
+            "false_accept_count": 144,
+            "false_flag_count": 129,
+            "true_accept_count": 705,
+            "true_flag_count": 842,
+            "coverage": 0.2591116173120729,
+            "selective_risk": 0.15,
+            "abstention_rate": 0.7408883826879271,
+            "human_review_workload": 0.879128701594533,
+            "accepted_error_rate": 0.1696113074204947,
+            "flag_precision": 0.8671472708547889,
+            "zero_coverage": false
+          },
+          "note": "Maximum validation coverage subject to the empirical risk constraint."
+        },
+        "risk_20pct": {
+          "target_risk": 0.2,
+          "feasible": true,
+          "thresholds": {
+            "lower": 0.3029745713305749,
+            "upper": 0.6666722189883332
+          },
+          "validation_metrics": {
+            "total": 7024,
+            "accept_count": 1349,
+            "flag_count": 1596,
+            "abstain_count": 4079,
+            "false_accept_count": 273,
+            "false_flag_count": 316,
+            "true_accept_count": 1076,
+            "true_flag_count": 1280,
+            "coverage": 0.41927676537585423,
+            "selective_risk": 0.2,
+            "abstention_rate": 0.5807232346241458,
+            "human_review_workload": 0.8079441913439636,
+            "accepted_error_rate": 0.20237212750185324,
+            "flag_precision": 0.8020050125313283,
+            "zero_coverage": false
+          },
+          "note": "Maximum validation coverage subject to the empirical risk constraint."
+        }
+      },
+      "score_definition": "P(mismatch) from Platt-recalibrated logistic regression; calibration is evaluated, not assumed"
+    }
+  },
+  "forced_threshold_criterion": "maximize validation balanced accuracy; predict mismatch when score >= threshold",
+  "primary_risk_targets": [
+    0.05,
+    0.1
+  ]
+}

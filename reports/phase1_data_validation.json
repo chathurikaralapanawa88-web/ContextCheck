@@ -1,0 +1,176 @@
+{
+  "annotation_total": 85360,
+  "official_counts_match": true,
+  "cross_split_caption_id_overlap": 0,
+  "splits": [
+    {
+      "split": "train",
+      "annotation_count": 71072,
+      "pristine_count": 35536,
+      "falsified_count": 35536,
+      "duplicate_annotation_rows": 0,
+      "caption_group_count": 35536,
+      "malformed_pair_groups": 0,
+      "source_dataset_counts": {
+        "0": 17768,
+        "1": 17768,
+        "2": 17768,
+        "3": 17768
+      }
+    },
+    {
+      "split": "val",
+      "annotation_count": 7024,
+      "pristine_count": 3512,
+      "falsified_count": 3512,
+      "duplicate_annotation_rows": 0,
+      "caption_group_count": 3512,
+      "malformed_pair_groups": 0,
+      "source_dataset_counts": {
+        "0": 1756,
+        "1": 1756,
+        "2": 1756,
+        "3": 1756
+      }
+    },
+    {
+      "split": "test",
+      "annotation_count": 7264,
+      "pristine_count": 3632,
+      "falsified_count": 3632,
+      "duplicate_annotation_rows": 0,
+      "caption_group_count": 3632,
+      "malformed_pair_groups": 0,
+      "source_dataset_counts": {
+        "0": 1816,
+        "1": 1816,
+        "2": 1816,
+        "3": 1816
+      }
+    }
+  ],
+  "joins": [
+    {
+      "split": "train",
+      "text_embedding_keys": 385850,
+      "image_embedding_keys": 473663,
+      "required_text_keys": 35536,
+      "required_image_keys": 59876,
+      "missing_text_keys": 0,
+      "missing_image_keys": 0,
+      "joined_pairs": 71072
+    },
+    {
+      "split": "val",
+      "text_embedding_keys": 40864,
+      "image_embedding_keys": 50000,
+      "required_text_keys": 3512,
+      "required_image_keys": 5943,
+      "missing_text_keys": 0,
+      "missing_image_keys": 0,
+      "joined_pairs": 7024
+    },
+    {
+      "split": "test",
+      "text_embedding_keys": 40915,
+      "image_embedding_keys": 50000,
+      "required_text_keys": 3632,
+      "required_image_keys": 6147,
+      "missing_text_keys": 0,
+      "missing_image_keys": 0,
+      "joined_pairs": 7264
+    }
+  ],
+  "embedding_files": [
+    {
+      "path": "news_clippings\\embeddings\\clip_text_embeddings\\clip_text_embeddings_train.pkl",
+      "sha256": "b214e318254bf03d5978f9ff83ff48f5b908e3c9b9f21fcbceffe22ae81b6a0b",
+      "entry_count": 385850,
+      "dimension_counts": {
+        "512": 385850
+      },
+      "dtypes": {
+        "float32": 385850
+      },
+      "invalid_key_count": 0,
+      "invalid_value_count": 0,
+      "non_finite_count": 0,
+      "zero_vector_count": 0
+    },
+    {
+      "path": "news_clippings\\embeddings\\clip_image_embeddings\\clip_image_embeddings_train.pkl",
+      "sha256": "3aac46a94b64cc79a8217093c0e60a9cee23a04e8454310d6455d9e7c41c0f33",
+      "entry_count": 473663,
+      "dimension_counts": {
+        "512": 473663
+      },
+      "dtypes": {
+        "float32": 473663
+      },
+      "invalid_key_count": 0,
+      "invalid_value_count": 0,
+      "non_finite_count": 0,
+      "zero_vector_count": 0
+    },
+    {
+      "path": "news_clippings\\embeddings\\clip_text_embeddings\\clip_text_embeddings_val.pkl",
+      "sha256": "3b345116bfc30d5d7bc3179e4d17b41853e7de0776f6a1f80b1a9be0a023124f",
+      "entry_count": 40864,
+      "dimension_counts": {
+        "512": 40864
+      },
+      "dtypes": {
+        "float32": 40864
+      },
+      "invalid_key_count": 0,
+      "invalid_value_count": 0,
+      "non_finite_count": 0,
+      "zero_vector_count": 0
+    },
+    {
+      "path": "news_clippings\\embeddings\\clip_image_embeddings\\clip_image_embeddings_val.pkl",
+      "sha256": "70b9c3efeac45d7a5a8a73a9025cdb62abe40fb6d6809b9fc842bc299f4fd669",
+      "entry_count": 50000,
+      "dimension_counts": {
+        "512": 50000
+      },
+      "dtypes": {
+        "float32": 50000
+      },
+      "invalid_key_count": 0,
+      "invalid_value_count": 0,
+      "non_finite_count": 0,
+      "zero_vector_count": 0
+    },
+    {
+      "path": "news_clippings\\embeddings\\clip_text_embeddings\\clip_text_embeddings_test.pkl",
+      "sha256": "7e4c96f98952b57d3d2ebd83476db3f1bb5202ac54dedcdb94e0a04defcfa438",
+      "entry_count": 40915,
+      "dimension_counts": {
+        "512": 40915
+      },
+      "dtypes": {
+        "float32": 40915
+      },
+      "invalid_key_count": 0,
+      "invalid_value_count": 0,
+      "non_finite_count": 0,
+      "zero_vector_count": 0
+    },
+    {
+      "path": "news_clippings\\embeddings\\clip_image_embeddings\\clip_image_embeddings_test.pkl",
+      "sha256": "408aa7ad2f7319a18b51412985d65535d1945f4155742aa4889536cb90514570",
+      "entry_count": 50000,
+      "dimension_counts": {
+        "512": 50000
+      },
+      "dtypes": {
+        "float32": 50000
+      },
+      "invalid_key_count": 0,
+      "invalid_value_count": 0,
+      "non_finite_count": 0,
+      "zero_vector_count": 0
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Excluded source data and restricted dataset-derived artifacts
+Assignment3_Data/
+news_clippings/
+results/phase2/models/
+results/phase2/predictions/
+results/phase2/logs/
+results/phase2_archive_*/
+
+# Canonical aggregate metrics, frozen configuration, provenance and figures
+# under results/phase2 are intentionally included in this submission.

@@ -1,0 +1,74 @@
+{
+  "verified_at": "2026-12-06T19:31:37+00:00",
+  "repository": "g-luo/news-clippings",
+  "revision": "a2bbe9a8125f47a5c26338125c71e05be0266cf7",
+  "files": [
+    {
+      "path": "news_clippings/embeddings/clip_image_embeddings/clip_image_embeddings_test.pkl",
+      "expected_size": 105640860,
+      "expected_sha256": "408aa7ad2f7319a18b51412985d65535d1945f4155742aa4889536cb90514570",
+      "exists": true,
+      "actual_size": 105640860,
+      "size_match": true,
+      "actual_sha256": "408aa7ad2f7319a18b51412985d65535d1945f4155742aa4889536cb90514570",
+      "sha256_match": true,
+      "verified": true
+    },
+    {
+      "path": "news_clippings/embeddings/clip_image_embeddings/clip_image_embeddings_train.pkl",
+      "expected_size": 1001241371,
+      "expected_sha256": "3aac46a94b64cc79a8217093c0e60a9cee23a04e8454310d6455d9e7c41c0f33",
+      "exists": true,
+      "actual_size": 1001241371,
+      "size_match": true,
+      "actual_sha256": "3aac46a94b64cc79a8217093c0e60a9cee23a04e8454310d6455d9e7c41c0f33",
+      "sha256_match": true,
+      "verified": true
+    },
+    {
+      "path": "news_clippings/embeddings/clip_image_embeddings/clip_image_embeddings_val.pkl",
+      "expected_size": 105641474,
+      "expected_sha256": "70b9c3efeac45d7a5a8a73a9025cdb62abe40fb6d6809b9fc842bc299f4fd669",
+      "exists": true,
+      "actual_size": 105641474,
+      "size_match": true,
+      "actual_sha256": "70b9c3efeac45d7a5a8a73a9025cdb62abe40fb6d6809b9fc842bc299f4fd669",
+      "sha256_match": true,
+      "verified": true
+    },
+    {
+      "path": "news_clippings/embeddings/clip_text_embeddings/clip_text_embeddings_test.pkl",
+      "expected_size": 86368983,
+      "expected_sha256": "7e4c96f98952b57d3d2ebd83476db3f1bb5202ac54dedcdb94e0a04defcfa438",
+      "exists": true,
+      "actual_size": 86368983,
+      "size_match": true,
+      "actual_sha256": "7e4c96f98952b57d3d2ebd83476db3f1bb5202ac54dedcdb94e0a04defcfa438",
+      "sha256_match": true,
+      "verified": true
+    },
+    {
+      "path": "news_clippings/embeddings/clip_text_embeddings/clip_text_embeddings_train.pkl",
+      "expected_size": 815540133,
+      "expected_sha256": "b214e318254bf03d5978f9ff83ff48f5b908e3c9b9f21fcbceffe22ae81b6a0b",
+      "exists": true,
+      "actual_size": 815540133,
+      "size_match": true,
+      "actual_sha256": "b214e318254bf03d5978f9ff83ff48f5b908e3c9b9f21fcbceffe22ae81b6a0b",
+      "sha256_match": true,
+      "verified": true
+    },
+    {
+      "path": "news_clippings/embeddings/clip_text_embeddings/clip_text_embeddings_val.pkl",
+      "expected_size": 86261352,
+      "expected_sha256": "3b345116bfc30d5d7bc3179e4d17b41853e7de0776f6a1f80b1a9be0a023124f",
+      "exists": true,
+      "actual_size": 86261352,
+      "size_match": true,
+      "actual_sha256": "3b345116bfc30d5d7bc3179e4d17b41853e7de0776f6a1f80b1a9be0a023124f",
+      "sha256_match": true,
+      "verified": true
+    }
+  ],
+  "all_verified": true
+}
