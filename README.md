@@ -1,8 +1,5 @@
 # ContextCheck — Evidence-Aware Image-Caption Mismatch Triage
 
-**Course:** CSC-761-DT1 — Advanced Artificial Intelligence  
-**Author:** Chathurika Ralapanawa  
-**Submission component:** Assignment 4 final-project code repository
 
 ContextCheck is an evidence-aware triage system for NewsCLIPpings image-caption
 pairs. It compares a CLIP cosine baseline with logistic regression over
